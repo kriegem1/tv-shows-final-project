@@ -6,13 +6,6 @@
 library(readr)
 tvshows <- read.csv("data.csv")
 
-#convert views and hours to numeric (i used YouTube because code was not working correctly before)
-tvshows$views[tvshows$views == ""] <- NA
-tvshows$hours[tvshows$hours == ""] <- NA
-
-tvshows$views <- as.numeric(gsub(",", "", tvshows$views))
-tvshows$hours <- as.numeric(gsub(",", "", tvshows$hours))
-
 # run 3 checks 
 dim(tvshows)
 names(tvshows)
