@@ -30,5 +30,8 @@ table(tvshows$age)
 linear_model <-lm(imdb_rating~as.factor(age),data = tvshows)
 summary(linear_model)
 
+#residuals 
+plot(linear_model, which=2)
+
 #box plot 
 boxplot(imdb_rating~as.factor(age),data=tvshows)
